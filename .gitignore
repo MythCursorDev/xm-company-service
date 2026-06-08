@@ -1,0 +1,7 @@
+.env
+server
+tmp/
+*.exe
+*.test
+.idea/
+.vscode/
